@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/archive-refs.js",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-21",
   "snapshots": {
     "http://web.archive.org/web/20211215180559/https://olavodecarvalho.org/": {
       "refId": "olavodecarvalho-org-wayback",
@@ -13,6 +13,12 @@
       "archiveUrl": "https://web.archive.org/web/20260907123028/https://abcnews.com/Nightline/Investigation/story?id=1616996",
       "timestamp": "20260907123028",
       "checkedAt": "2026-09-07"
+    },
+    "https://academic.oup.com/book/48491": {
+      "refId": "gilman-conversations",
+      "archiveUrl": "https://web.archive.org/web/20261213230021/https://academic.oup.com/book/48491",
+      "timestamp": "20261213230021",
+      "checkedAt": "2026-12-21"
     },
     "https://agenciabrasil.ebc.com.br/geral/noticia/2022-01/olavo-de-carvalho-morre-aos-74-anos-nos-estados-unidos": {
       "refId": "agenciabrasil-obit",
