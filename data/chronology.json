@@ -266,7 +266,8 @@
         "calil-argumentum",
         "sedgwick-blog",
         "sedgwick-aries-2021",
-        "cof-transcriptions"
+        "cof-transcriptions",
+        "cronologia-tariqa"
       ],
       "threads": [
         "tariqa-traditionalism"
@@ -2400,6 +2401,14 @@
       "publisher": "CartaCapital",
       "publisherNote": "left-leaning magazine — critical perspective",
       "type": "news"
+    },
+    {
+      "id": "cronologia-tariqa",
+      "title": "Tariqa Maryamiyya — Cronologia",
+      "url": "https://cronologia.github.io/tariqa/en/",
+      "publisher": "Cronologia",
+      "publisherNote": "sibling Cronologia site, not independent evidence; cited for the differing accounts of the year of the break with Schuon",
+      "type": "database"
     }
   ],
   "philosophers": {
