@@ -135,6 +135,15 @@ ${renderReceptionRows(reception, esc)}
   <meta name="description" content="${esc(entry.summary || '')}">
 ${analytics || ''}
   <link rel="stylesheet" href="../../styles.css">
+  <style>
+    /* This page keeps the solid header, where the shared link colours vanish. */
+    @media screen {
+      .site-header .lang-switch a, .site-header sup.cite a, .site-header .updated a { color: #fff; }
+      .site-header .lang-switch a:hover { background: rgba(0, 0, 0, .25); }
+      .site-header .updated a, .site-header sup.cite a { text-decoration: underline; }
+      .site-header .updated { opacity: 1; }
+    }
+  </style>
 ${seoHead(pageMeta, base, route, lang)}
 </head>
 <body>

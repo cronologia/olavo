@@ -6,7 +6,7 @@
     "language": "en",
     "layout": "river",
     "siteUrl": "https://cronologia.github.io/olavo/",
-    "lastUpdated": "2026-08-04",
+    "lastUpdated": "2026-12-26",
     "dataQualityNote": "Work-in-progress dataset compiled from public sources (see references). Contested claims — above all his influence on the Bolsonaro government, the cause of his death, and the episodes of his early trajectory — are attributed to their authors, never asserted in this site's voice. Dates not verified against a primary source are flagged. Corrections against primary sources are welcome.",
     "vizChips": [
       {
@@ -261,12 +261,13 @@
       "dateVerified": false,
       "place": "Brazil",
       "title": "Involvement with Sufi Islam (the Maryamiyya of Frithjof Schuon)",
-      "text": "Calil (2021) states he converted to Islam in 1984, took the name Sidi Mohammad Ibrahim, and set up a tariqa of his own that dissolved within months. Sedgwick (2021) documents the sequence from the Lings correspondence: after contacting Marco Pallis, Carvalho and some of his followers corresponded with Martin Lings, who explained that 'entering Islam' was the appropriate preparation for the Maryami tariqa — which they did. Lings's letters address him as 'Sidi Muhammad' from June 1985; they were deposited at the São Paulo state court in 1990 as evidence in a case brought by a former follower, which Carvalho won. Sedgwick places him at the 1985 Traditionalist conference in Lima where Lings was present, but marks that presence as deduced rather than documented; he records that in 1986 Carvalho led a group of Brazilians to Bloomington, Indiana, where Schuon appointed him muqaddam (Sufi representative) for Brazil. Carvalho himself later said he had 'entered' Islam rather than converted, in Guénon's sense. On the exit Sedgwick is only relative — 'within a few years' he became disenchanted, telling an interviewer he had discovered that Schuon backed a rival for the leadership of the Brazilian Maryamiyya and had endorsed rumours against him — which converges with his own telling in the course: met Schuon in 1986, made muqaddam on arrival, stayed about a year and a half, provoked his own expulsion, placing the exit around 1987–88 (per the community transcriptions). He later disavowed the period's books as reflecting 'more a duty of obedience' to Schuon than his own thought.",
+      "text": "Calil (2021) states he converted to Islam in 1984, took the name Sidi Mohammad Ibrahim, and set up a tariqa of his own that dissolved within months. Sedgwick (2021) documents the sequence from the Lings correspondence: after contacting Marco Pallis, Carvalho and some of his followers corresponded with Martin Lings, who explained that 'entering Islam' was the appropriate preparation for the Maryami tariqa — which they did. Lings's letters address him as 'Sidi Muhammad' from June 1985; they were deposited at the São Paulo state court in 1990 as evidence in a case brought by a former follower, which Carvalho won. Sedgwick places him at the 1985 Traditionalist conference in Lima where Lings was present, but marks that presence as deduced rather than documented; he records that in 1986 Carvalho led a group of Brazilians to Bloomington, Indiana, where Schuon appointed him muqaddam (Sufi representative) for Brazil. Carvalho himself later said he had 'entered' Islam rather than converted, in Guénon's sense. On the exit Sedgwick is only relative — 'within a few years' he became disenchanted, telling an interviewer he had discovered that Schuon backed a rival for the leadership of the Brazilian Maryamiyya and had endorsed rumours against him — which converges with his own telling in the course: met Schuon in 1986, made muqaddam on arrival, stayed about a year and a half, provoked his own expulsion, placing the exit around 1987–88 (per the community transcriptions). The sibling Tariqa chronology sets this beside other accounts that differ on the year, and places the break at 1989, unverified. He later disavowed the period's books as reflecting 'more a duty of obedience' to Schuon than his own thought.",
       "sources": [
         "calil-argumentum",
         "sedgwick-blog",
         "sedgwick-aries-2021",
-        "cof-transcriptions"
+        "cof-transcriptions",
+        "cronologia-tariqa"
       ],
       "threads": [
         "tariqa-traditionalism"
@@ -275,16 +276,33 @@
     {
       "year": 1986,
       "date": "1986",
-      "dateVerified": true,
+      "dateVerified": false,
       "place": "São Paulo, Brazil",
-      "title": "Publishes Fronteiras da Tradição, his first book beyond astrology",
-      "text": "Lectures from his Traditionalist teaching period — several first given at the Editora Astrociência in Rio de Janeiro — are published as Fronteiras da Tradição (São Paulo: Nova Stella, 1986), per Sedgwick (2021) his first book on a topic other than astrology. Its references are 'almost without exception' the major Traditionalist authors; it urges an orthodox religion as the exoteric frame for esoteric practice and warns against pseudo-initiatic organizations, citing A Tradição as an example. The volume also reprints the 1982 Jornal da Tarde article.",
+      "title": "Publishes Fronteiras da Tradição",
+      "text": "Lectures from his Traditionalist teaching period — several first given at the Editora Astrociência in Rio de Janeiro — are published as Fronteiras da Tradição (São Paulo: Nova Stella), dated 1986 by Sedgwick (2021) and 1987 by his own curriculum vitae. Sedgwick calls it his first book on a topic other than astrology; the CV lists earlier titles from 1983, among them O Crime da Madre Agnes, subtitled as a study of the confusion between spirituality and psychism. Its references are 'almost without exception' the major Traditionalist authors; it urges an orthodox religion as the exoteric frame for esoteric practice and warns against pseudo-initiatic organizations, citing A Tradição as an example. The volume also reprints the 1982 Jornal da Tarde article.",
       "sources": [
-        "sedgwick-aries-2021"
+        "sedgwick-aries-2021",
+        "olavo-cv-pdf"
       ],
       "threads": [
         "tariqa-traditionalism",
         "philosophy-teaching"
+      ],
+      "dateClaims": [
+        {
+          "year": 1986,
+          "by": "Sedgwick (2021)",
+          "sources": [
+            "sedgwick-aries-2021"
+          ]
+        },
+        {
+          "year": 1987,
+          "by": "His own curriculum vitae",
+          "sources": [
+            "olavo-cv-pdf"
+          ]
+        }
       ]
     },
     {
@@ -340,8 +358,9 @@
       "dateVerified": true,
       "place": "Rio de Janeiro, Brazil",
       "title": "Publishes Aristóteles em Nova Perspectiva",
-      "text": "His 'theory of the four discourses' reading of Aristotle (Topbooks); year and publisher rest on a single tertiary source.",
+      "text": "His 'theory of the four discourses' reading of Aristotle (Topbooks); his own curriculum vitae gives the same year and publisher as English Wikipedia.",
       "sources": [
+        "olavo-cv-pdf",
         "wikipedia-en"
       ],
       "threads": [
@@ -359,6 +378,37 @@
         "gazetadopovo-obit",
         "calil-argumentum",
         "wikipedia-pt"
+      ],
+      "threads": [
+        "philosophy-teaching"
+      ]
+    },
+    {
+      "year": 1998,
+      "date": "1998-09-20",
+      "dateVerified": false,
+      "place": "Brazil",
+      "title": "Interviewed by Boris Casoy on TV Record",
+      "text": "A television interview on the programme Passando a Limpo, of which a recording survives. His curriculum vitae lists the programme among his television interviews, without a date. The recording has been machine-transcribed but not checked by ear, so nothing said in it is reported here.",
+      "dateNote": "The day comes from the uploader's title for the recording. A review of the machine transcript found that the football scores read on air match the Brazilian championship results of 20 September 1998; that comparison has not been repeated against the audio, so the date stays flagged.",
+      "sources": [
+        "olavo-video-casoy-1998",
+        "olavo-cv-pdf",
+        "rsssf-brasil-1998"
+      ],
+      "threads": [
+        "politics-influence"
+      ]
+    },
+    {
+      "year": 1998,
+      "date": "1998-09-29",
+      "dateVerified": true,
+      "place": "São Paulo, Brazil",
+      "title": "Debates 'A Moral' with the Dominican friar Carlos Josaphat",
+      "text": "The seventh programme of the 1998 series of Diálogos Impertinentes, promoted jointly by Folha de S.Paulo, Sesc and PUC-SP: a two-hour conversation with the theologian Carlos Josaphat at the theatre of the Catholic University in São Paulo, moderated by Sérgio Dávila and broadcast live by TV PUC. The university's page, which carries the recording, gives the date and the participants. It introduces him as an essayist and journalist.",
+      "sources": [
+        "pucsp-moral-1998"
       ],
       "threads": [
         "philosophy-teaching"
@@ -387,7 +437,7 @@
       "dateVerified": true,
       "place": "Porto Alegre, RS, Brazil",
       "title": "Speaks at the 13th Fórum da Liberdade",
-      "text": "His earliest surviving recorded appearance. The edition's theme was the Brazilian quincentenary — 'Mil anos: o Brasil em perspectiva' — and he argued that a country reflecting on five hundred years of history had collapsed the question into a quarrel about present economic policy. He named the gap a parallax, borrowing the term from photography, and applied it to the lettered class rather than to an individual. Olívio Dutra, then governor of Rio Grande do Sul, had spoken from the same platform, and Carvalho answered him by name while calling him honest. The recording does not state the edition number; it is fixed by the Forum's own list of editions.",
+      "text": "Among the earliest of his recorded appearances located so far, after two television broadcasts of September 1998. The edition's theme was the Brazilian quincentenary — 'Mil anos: o Brasil em perspectiva' — and he argued that a country reflecting on five hundred years of history had collapsed the question into a quarrel about present economic policy. He named the gap a parallax, borrowing the term from photography, and applied it to the lettered class rather than to an individual. Olívio Dutra, then governor of Rio Grande do Sul, had spoken from the same platform, and Carvalho answered him by name while calling him honest. The recording does not state the edition number; it is fixed by the Forum's own list of editions.",
       "sources": [
         "olavo-video-fdl-2000",
         "fdl-edicoes-wiki"
@@ -536,7 +586,7 @@
       "dateVerified": false,
       "place": "Arlington, VA, USA",
       "title": "First dated lecture to a Washington audience, at the Atlas Foundation",
-      "text": "Four months after he settled in Virginia, his curriculum vitae records a talk titled “Brazilian left: from victory to defeat to victory again” at the Atlas Foundation for Economic Studies in Arlington, Virginia. His English-language résumé gives the same date to a talk at the “Atlas Economic Research Foundation” in Washington D.C., and adds a second talk eight days later at Georgetown University's Center for Latin American Studies on 23 September 2005 that the Portuguese CV omits altogether. Both documents are his own; no programme, report or recording of either occasion has been found.",
+      "text": "In the year he moved to Virginia, his curriculum vitae records a talk titled “Brazilian left: from victory to defeat to victory again” at the Atlas Foundation for Economic Studies in Arlington, Virginia. His English-language résumé gives the same date to a talk at the “Atlas Economic Research Foundation” in Washington D.C., and adds a second talk eight days later at Georgetown University's Center for Latin American Studies on 23 September 2005 that the Portuguese CV omits altogether. Both documents are his own; no programme, report or recording of either occasion has been found.",
       "sources": [
         "olavo-cv-pdf",
         "olavo-resume-en"
@@ -690,12 +740,12 @@
       "dateVerified": true,
       "place": "USA",
       "title": "Founds the Inter-American Institute for Philosophy, Government, and Social Thought",
-      "text": "Founded in late 2009 (its web domain was registered 10 December 2009 and it operated as a Virginia 501(c)(3), per IRS records); Olavo served as president. He announced its closure himself on 29 November 2018 ('Fechei o Interamerican...'), reported by the press days later.",
+      "text": "Created in 2009 according to Catraca Livre; its web domain was registered on 10 December of that year. The IRS record of it as a Virginia 501(c)(3) does not carry the founding date: the only date it states is April 2017. Olavo served as president. He announced its closure himself on 29 November 2018 ('Fechei o Interamerican...'), reported by the press days later.",
       "sources": [
-        "propublica-iai",
         "catracalivre-iai",
-        "olavofb-iai",
-        "rdap-iai"
+        "rdap-iai",
+        "propublica-iai",
+        "olavofb-iai"
       ],
       "threads": [
         "philosophy-teaching",
@@ -930,9 +980,11 @@
       "dateVerified": true,
       "place": "Brasília, Brazil",
       "title": "Ernesto Araújo named foreign minister; the press attributes the choice to Olavo",
-      "text": "Fox News (14 November 2018) and other outlets reported Bolsonaro chose the little-known diplomat after Olavo recommended him. Attribution of ministerial picks to Olavo — Araújo at Itamaraty, Ricardo Vélez Rodríguez and later Abraham Weintraub at Education — is a press and academic characterization (Calil 2021; Gazeta do Povo calls him the ministers' 'guru'), which Olavo himself alternately embraced and dismissed.",
+      "text": "Bolsonaro announced the diplomat as his foreign minister on 14 November 2018 (Fox News). That Olavo had recommended him is stated by Poder360 in its obituary, and CartaCapital reported in December 2021 that Olavo had acknowledged to the Federal Police suggesting Araújo's name, and Ricardo Vélez's for Education, while denying any influence over the government. Attribution of ministerial picks to Olavo — Araújo at Itamaraty, Ricardo Vélez Rodríguez and later Abraham Weintraub at Education — is a press and academic characterization (Calil 2021; Gazeta do Povo calls him the ministers' 'guru'), which Olavo himself alternately embraced and dismissed.",
       "sources": [
         "foxnews-araujo",
+        "poder360-obit",
+        "cartacapital-depoimento-pf",
         "calil-argumentum",
         "gazetadopovo-riobranco"
       ],
@@ -997,15 +1049,16 @@
       "date": "2020-11-11",
       "dateVerified": true,
       "place": "Brazil",
-      "title": "Court upholds R$ 2.9 million owed to Caetano Veloso",
-      "text": "Consultor Jurídico reported that his appeal failed against accumulated daily fines plus R$ 65,000 in moral damages, for refusing to delete 2017 social-media posts about the musician Caetano Veloso that the courts had found defamatory. In 2024 CartaCapital reported his heirs were notified of the debt.",
+      "title": "Appeal judge refuses to suspend a R$ 2.9 million order in the Caetano Veloso case",
+      "text": "Consultor Jurídico reported that a judge of the Rio de Janeiro appeal court refused to suspend, while the appeal was pending, the order that he pay the musician Caetano Veloso R$ 2.9 million. The sum was the accumulated fine for not removing 2017 social-media posts over which he had been ordered to pay moral damages. The ruling did not decide the case: two appeals, one of them against the amount of the fine, were still to be judged by the court's 12th Civil Chamber. The moral damages themselves, R$ 65,966.78, had been deposited in court in August. How the two appeals ended has not been established here; his heirs were notified of the debt in 2023.",
       "sources": [
         "conjur-caetano",
         "cartacapital-herdeiras"
       ],
       "threads": [
         "politics-influence"
-      ]
+      ],
+      "dateNote": "The date is that of the report."
     },
     {
       "year": 2021,
@@ -1028,18 +1081,21 @@
     },
     {
       "year": 2021,
-      "date": "2021-11-17",
+      "date": "2021-11",
       "dateVerified": true,
       "place": "Virginia, USA",
       "title": "Returns to the United States after treatment in Brazil",
-      "text": "Returned to the US on 17 November 2021, after four months hospitalized in São Paulo (Folha PE; Poder360's obituary timeline).",
+      "text": "He was back in Virginia by 16 November 2021, when he published a video saying he was at home; he had come to Brazil in July for medical treatment (Folha PE). Diário de Pernambuco, relaying Folha de S.Paulo, reported that the Federal Police had summoned him on 9 November to testify in the 'digital militias' inquiry and that his defence replied that his health did not allow it; the police would not confirm the summons. In the video he said that he had been offered a sudden flight while in hospital. CartaCapital later reported that he testified by videoconference, denied having left to avoid being questioned in person, and said he had learned of the summons only on the way from São Paulo to Asunción, Paraguay.",
       "sources": [
         "folhape-retorno",
-        "poder360-obit"
+        "poder360-obit",
+        "diariope-intimacao",
+        "cartacapital-depoimento-pf"
       ],
       "threads": [
         "health"
-      ]
+      ],
+      "dateNote": "By 16 November 2021: Folha PE dates the video to Tuesday the 16th. Poder360's obituary timeline puts the return on the 17th, the day after he had said he was home. The day he travelled is not established."
     },
     {
       "year": 2021,
@@ -1225,10 +1281,11 @@
     },
     {
       "name": "Ernesto Araújo",
-      "role": "Foreign minister 2019–2021; his appointment was widely attributed to Olavo's recommendation (Fox News, November 2018)",
+      "role": "Foreign minister 2019–2021; Poder360's obituary says Olavo had recommended him, and CartaCapital reported that Olavo told the Federal Police he had suggested the name",
       "country": "Brazil",
       "sources": [
-        "foxnews-araujo"
+        "poder360-obit",
+        "cartacapital-depoimento-pf"
       ]
     },
     {
@@ -1324,7 +1381,7 @@
     },
     {
       "name": "Caetano Veloso",
-      "role": "Musician; won cumulative fines and damages (R$ 2.9 million upheld in 2020) over 2017 posts the courts found defamatory",
+      "role": "Musician; sued him over 2017 social-media posts and was awarded moral damages. In November 2020 an appeal judge refused to suspend an order for R$ 2.9 million in accumulated fines, with two appeals still pending",
       "dates": "b. 1942",
       "country": "Brazil",
       "sources": [
@@ -1384,9 +1441,11 @@
       "name": "Inter-American Institute for Philosophy, Government, and Social Thought",
       "founded": "2009",
       "place": "USA",
-      "relation": "Founder and president; closed 2018 per English Wikipedia (single tertiary source for both dates)",
+      "relation": "Founder and president. Created in 2009 per Catraca Livre, with its web domain registered that December; he said he had closed it in a statement mirrored on 29 November 2018, and Catraca Livre reported on 1 December 2018 that it had disappeared",
       "sources": [
-        "wikipedia-en"
+        "catracalivre-iai",
+        "rdap-iai",
+        "olavofb-iai"
       ]
     },
     {
@@ -1815,9 +1874,9 @@
     {
       "id": "cof-transcriptions",
       "title": "COF — community transcriptions of the Curso Online de Filosofia (585 lectures)",
-      "url": "https://github.com/alissonryan/cof-olavo",
+      "url": "https://github.com/osescribas/cof",
       "publisher": "Community transcription repository",
-      "publisherNote": "upstream declares CC0 for the transcription work; the lectures remain the estate's",
+      "publisherNote": "upstream declares CC0 for the transcription work; the lectures remain the estate's. The copy first cited here (alissonryan/cof-olavo) has gone offline; this one was compared on 26 December 2026 with the lecture counts used on this site, and every count matched",
       "type": "corpus"
     },
     {
@@ -2303,16 +2362,63 @@
       "publisher": "True Outspeak (BlogTalkRadio)",
       "type": "video",
       "publisherNote": "8 October 2007, dated from the title parenthetical. Auto-captioned but speaker-separated — the passage is his answer to a named caller's question, so the attribution is legible from the transcript, unlike the collection's unlabelled series (archive#62). Nothing quoted as his exact words pending audio."
+    },
+    {
+      "id": "pucsp-moral-1998",
+      "title": "Diálogos Impertinentes — A Moral, 29/09/1998",
+      "url": "https://pucsp.br/pucplay/video/dialogos-impertinentes-moral-29091998",
+      "publisher": "PUC-SP (PUC Play)",
+      "type": "video"
+    },
+    {
+      "id": "olavo-video-casoy-1998",
+      "title": "Olavo de Carvalho e Boris Casoy - Entrevista (TV Record - 20/09/1998)",
+      "url": "https://www.youtube.com/watch?v=vf5IxZ3Frto",
+      "publisher": "YouTube",
+      "publisherNote": "posted by a private uploader, whose title supplies the date",
+      "type": "video"
+    },
+    {
+      "id": "rsssf-brasil-1998",
+      "title": "Brazil 1998 — championship results",
+      "url": "https://www.rsssf.org/tablesb/braz98.html",
+      "publisher": "RSSSF",
+      "publisherNote": "used only for the football results of 20 September 1998",
+      "type": "database"
+    },
+    {
+      "id": "diariope-intimacao",
+      "title": "Olavo de Carvalho deixa o Brasil 'à francesa' após PF intimá-lo a depor, diz site",
+      "url": "https://www.diariodepernambuco.com.br/noticia/politica/2021/11/olavo-de-carvalho-deixa-o-brasil-a-francesa-apos-pf-intima-lo-a-depo.html",
+      "publisher": "Diário de Pernambuco",
+      "publisherNote": "relays Folha de S.Paulo's report of the summons",
+      "type": "news"
+    },
+    {
+      "id": "cartacapital-depoimento-pf",
+      "title": "À PF, Olavo de Carvalho diz que não tem relação com Bolsonaro e nem com Carlos e Eduardo",
+      "url": "https://www.cartacapital.com.br/politica/a-pf-olavo-de-carvalho-diz-que-nao-tem-relacao-com-bolsonaro-e-nem-com-carlos-e-eduardo/",
+      "publisher": "CartaCapital",
+      "publisherNote": "left-leaning magazine — critical perspective",
+      "type": "news"
+    },
+    {
+      "id": "cronologia-tariqa",
+      "title": "Tariqa Maryamiyya — Cronologia",
+      "url": "https://cronologia.github.io/tariqa/en/",
+      "publisher": "Cronologia",
+      "publisherNote": "sibling Cronologia site, not independent evidence; cited for the differing accounts of the year of the break with Schuon",
+      "type": "database"
     }
   ],
   "philosophers": {
     "_meta": {
       "what": "Wave-1 philosopher pages (olavo#2): each philosopher's life-and-works timeline from standard public references, rendered together with the COF reception index (data/cof-reception.json). English is authoritative; pt/es come from the i18n caches.",
-      "selection": "The twenty most engaged philosophers in the COF corpus by the corrected word-boundary measurement; shipped in two waves (olavo#2).",
+      "selection": "Twenty philosophers chosen by presence in the COF corpus (corrected word-boundary measurement), shipped in two waves (olavo#2), plus Philo of Alexandria (olavo#11) and René Girard, added for other reasons.",
       "disciplineNote": "Timeline entries assert the philosopher's own public record; the reception layer asserts what Olavo said and when — never what the philosopher 'really' meant (AGENTS.md rule 6). Scholarly date estimates carry approx: true and render with a flag.",
       "readings": "Qualitative reception (olavo#11 wave 2), drawn from the Curso História Essencial da Filosofia — eight recorded sessions of 2002, seven years before the Curso Online de Filosofia the counts above measure. Each entry records how HE characterises the philosopher, attributed and dated to the course; the project does not adjudicate who is right. The recordings are machine-transcribed and unchecked against audio, so everything here is paraphrase and nothing is quoted."
     },
-    "intro": "The twenty philosophers most engaged by the Curso Online de Filosofia, by measured presence in the 585-lecture corpus. Each page carries the thinker's own life and works, and the record of which lectures engage him.",
+    "intro": "Twenty-two philosophers: twenty chosen by their measured presence in the 585-lecture corpus of the Curso Online de Filosofia, and two, Philo of Alexandria and René Girard, added for other reasons. Each page carries the thinker's own life and works, and the record of which lectures engage him.",
     "philosophers": [
       {
         "slug": "aristoteles",
@@ -5180,7 +5286,7 @@
       {
         "id": "cof-transcriptions",
         "title": "COF — community transcriptions of the Curso Online de Filosofia (585 lectures)",
-        "url": "https://github.com/alissonryan/cof-olavo",
+        "url": "https://github.com/osescribas/cof",
         "publisher": "Community transcription repository (upstream declares CC0 for the transcription work; the lectures remain the estate's)",
         "type": "corpus"
       },
@@ -6734,7 +6840,7 @@
             "title": "Fronteiras da Tradição",
             "publisher": "Nova Stella, São Paulo",
             "kind": "book",
-            "note": "His CV dates it 1987; some catalogues and this chronology previously said 1986. A second source now agrees with the CV and adds the publisher — Nova Stella, São Paulo, 1987 — so 1987 is followed here with the disagreement still on the record rather than erased."
+            "note": "His CV dates it 1987; Sedgwick (2021) and some catalogues say 1986, and the chronology shows both. A second source now agrees with the CV and adds the publisher — Nova Stella, São Paulo, 1987 — so 1987 is followed here with the disagreement still on the record rather than erased."
           }
         ]
       },
