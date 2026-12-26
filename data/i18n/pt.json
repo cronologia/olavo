@@ -1,7 +1,7 @@
 {
   "_meta": {
     "targetLang": "pt",
-    "coverage": "1309 strings",
+    "coverage": "1313 strings",
     "generatedBy": "hand-authored translations committed with the data (ADR-0004); philosopher layer authored alongside the EN data 2026-08-02, chronology layer 2026-08-03, doctrines layer 2026-08-03; CV layer 2026-08-04; Girard page and Mário Ferreira dos Santos rebuild 2026-08-05; Colonial Heights residential courses 2026-08-08; deep-review corrections and the 1998 broadcasts 2026-12-26",
     "humanReviewed": false,
     "aiReview": {
@@ -1321,6 +1321,10 @@
     "used only for the football results of 20 September 1998": "usado apenas para os resultados de futebol de 20 de setembro de 1998",
     "relays Folha de S.Paulo's report of the summons": "reproduz a notícia da Folha de S.Paulo sobre a intimação",
     "left-leaning magazine — critical perspective": "revista de esquerda — perspectiva crítica",
-    "sibling Cronologia site, not independent evidence; cited for the differing accounts of the year of the break with Schuon": "site irmão da Cronologia, não é prova independente; citado pelos relatos que divergem quanto ao ano da ruptura com Schuon"
+    "sibling Cronologia site, not independent evidence; cited for the differing accounts of the year of the break with Schuon": "site irmão da Cronologia, não é prova independente; citado pelos relatos que divergem quanto ao ano da ruptura com Schuon",
+    "d. 2026": "m. 2026",
+    "b. 1955": "n. 1955",
+    "b. 1962": "n. 1962",
+    "b. 1942": "n. 1942"
   }
 }
