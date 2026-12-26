@@ -3,7 +3,7 @@
   "customized": {
     "renderPage": {
       "reason": "the philosophers, doctrines and works sections and their nav links",
-      "base": "ad7f7a46fe89"
+      "base": "4ba34932b541"
     },
     "main": {
       "reason": "writes the philosopher pages for each locale, with the page-language notice",
