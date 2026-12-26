@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/archive-refs.js",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "snapshots": {
     "http://web.archive.org/web/20211215180559/https://olavodecarvalho.org/": {
       "refId": "olavodecarvalho-org-wayback",
@@ -140,6 +140,12 @@
       "archiveUrl": "https://web.archive.org/web/20260803100651/https://github.com/alissonryan/cof-olavo",
       "timestamp": "20260803100651",
       "checkedAt": "2026-08-03"
+    },
+    "https://github.com/osescribas/cof": {
+      "refId": "cof-transcriptions",
+      "archiveUrl": "https://web.archive.org/web/20241120040304/https://github.com/osescribas/cof",
+      "timestamp": "20241120040304",
+      "checkedAt": "2026-12-26"
     },
     "https://global.oup.com/academic/product/against-the-modern-world-9780195396010": {
       "refId": "sedgwick-oup",
@@ -410,6 +416,12 @@
       "archiveUrl": "https://web.archive.org/web/20260130095420/https://pubmed.ncbi.nlm.nih.gov/18575181/",
       "timestamp": "20260130095420",
       "checkedAt": "2026-08-10"
+    },
+    "https://pucsp.br/pucplay/video/dialogos-impertinentes-moral-29091998": {
+      "refId": "pucsp-moral-1998",
+      "archiveUrl": "https://web.archive.org/web/20251213222333/https://www.pucsp.br/pucplay/video/dialogos-impertinentes-moral-29091998",
+      "timestamp": "20251213222333",
+      "checkedAt": "2026-12-26"
     },
     "https://rdap.publicinterestregistry.org/rdap/domain/midiasemmascara.org": {
       "refId": "rdap-msm-org",
@@ -723,6 +735,12 @@
       "timestamp": "20241222164939",
       "checkedAt": "2026-08-02"
     },
+    "https://www.cartacapital.com.br/politica/a-pf-olavo-de-carvalho-diz-que-nao-tem-relacao-com-bolsonaro-e-nem-com-carlos-e-eduardo/": {
+      "refId": "cartacapital-depoimento-pf",
+      "archiveUrl": "https://web.archive.org/web/20240107170026/https://www.cartacapital.com.br/politica/a-pf-olavo-de-carvalho-diz-que-nao-tem-relacao-com-bolsonaro-e-nem-com-carlos-e-eduardo/",
+      "timestamp": "20240107170026",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.cnnbrasil.com.br/nacional/presidente-bolsonaro-declara-luto-oficial-apos-morte-de-olavo-de-carvalho/": {
       "refId": "cnnbrasil-luto",
       "archiveUrl": "https://web.archive.org/web/20250121103408/https://www.cnnbrasil.com.br/nacional/presidente-bolsonaro-declara-luto-oficial-apos-morte-de-olavo-de-carvalho/",
@@ -764,6 +782,12 @@
       "archiveUrl": "https://web.archive.org/web/20250620035817/https://www.curitiba.pr.leg.br/informacao/noticias/camara-homenageia-olavo-de-carvalho",
       "timestamp": "20250620035817",
       "checkedAt": "2026-08-03"
+    },
+    "https://www.diariodepernambuco.com.br/noticia/politica/2021/11/olavo-de-carvalho-deixa-o-brasil-a-francesa-apos-pf-intima-lo-a-depo.html": {
+      "refId": "diariope-intimacao",
+      "archiveUrl": "https://web.archive.org/web/20221212213343/https://www.diariodepernambuco.com.br/noticia/politica/2021/11/olavo-de-carvalho-deixa-o-brasil-a-francesa-apos-pf-intima-lo-a-depo.html",
+      "timestamp": "20221212213343",
+      "checkedAt": "2026-12-26"
     },
     "https://www.em.com.br/app/noticia/politica/2021/12/21/interna_politica,1332882/olavo-de-carvalho-sobre-chances-de-reeleicao-de-bolsonaro-briga-perdida.shtml": {
       "refId": "em-briga-2021",
@@ -1029,6 +1053,12 @@
       "timestamp": "20260803100506",
       "checkedAt": "2026-08-03"
     },
+    "https://www.rsssf.org/tablesb/braz98.html": {
+      "refId": "rsssf-brasil-1998",
+      "archiveUrl": "https://web.archive.org/web/20261103160135/https://www.rsssf.org/tablesb/braz98.html",
+      "timestamp": "20261103160135",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.scielo.br/j/anp/a/hKjVTWVT6XCm64MBFM4vLjx/?lang=en": {
       "refId": "arquivos-2015",
       "archiveUrl": "https://web.archive.org/web/20260219114857/http://www.scielo.br/j/anp/a/hKjVTWVT6XCm64MBFM4vLjx/?lang=en",
@@ -1136,6 +1166,12 @@
       "archiveUrl": "https://web.archive.org/web/20220805033343/https://www.youtube.com/watch?v=p1vP7q1w1JQ",
       "timestamp": "20220805033343",
       "checkedAt": "2026-08-04"
+    },
+    "https://www.youtube.com/watch?v=vf5IxZ3Frto": {
+      "refId": "olavo-video-casoy-1998",
+      "archiveUrl": "https://web.archive.org/web/20261029183150/https://www.youtube.com/watch?v=vf5IxZ3Frto",
+      "timestamp": "20261029183150",
+      "checkedAt": "2026-12-26"
     },
     "https://www.youtube.com/watch?v=x0D0ZZrQnsY": {
       "refId": "marsili-anima-household",

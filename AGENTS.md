@@ -109,7 +109,8 @@ docs/                    COMPILED OUTPUT, served by GitHub Pages (committed)
 The site ships in **English (default, authoritative), Spanish and Portuguese**.
 Unlike the template default, this repo's `es`/`pt` caches are **hand-authored**
 and committed together with the data they translate (ADR-0004); the visible
-disclaimer says "hand-reviewed translation; English is the reference version".
+disclaimer says that the assistant wrote the translation, that no person has
+reviewed it, and that English is the reference version.
 The language is a path segment **after** the project (`/<repo>/{en|pt|es}/…`)
 because GitHub Pages serves each repo under `https://<org>.github.io/<repo>/`;
 `/<repo>/` redirects to the visitor's locale. See `adrs/0001-multilingual.md`,
@@ -297,6 +298,6 @@ AND has no snapshot** is marked `priorityArchive` — top of the queue for
 
 ## Data quality & sourcing rules
 
-<Adapt the subject-specific rules here: the project's disambiguations, its
-contested terrain, its primary sources. Keep the five core rules from the
-sourcing-rules skill verbatim in spirit.>
+The five core rules are in the `sourcing-rules` skill; load it before any data
+edit. The rules particular to this subject are in "Subject-specific rules" above,
+and the naming variants and ASR manglings are in `KEYWORDS.md`.

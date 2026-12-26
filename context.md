@@ -29,7 +29,7 @@ point at, instead of each project re-explaining him in event notes.
 
 1. **The chronology** (`data/chronology.json` events): his life and works —
    journalism, books with publication dates, the move abroad, the COF, the
-   political years, death and the disputes around it. 40 of 62 event
+   political years, death and the disputes around it. 40 of 65 event
    dates are verified against external sources; the rest carry
    `dateVerified: false` with their provenance stated, and every flag and
    disagreement is visible in the entries.

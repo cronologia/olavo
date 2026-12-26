@@ -20,15 +20,16 @@ the dated lectures that engage them.
 - The build is a zero-dependency Node compiler from
   [cronologia/core](https://github.com/cronologia/core)'s template:
   `node scripts/validate-data.js && node --test && node build.js`.
-- English is authoritative; `es`/`pt` are pre-authored machine-translation
-  caches with a visible disclaimer.
+- English is authoritative; `es`/`pt` are translations written by an AI
+  assistant and committed with the data, without line-by-line human review;
+  each page says so in a visible disclaimer (ADR-0004).
 
 ## Status
 
 Bootstrapped and built out 2026-08-02 (hub ticket: cronologia.github.io#30).
-Live: the chronology (62 events, 40 external-source-verified dates), all
+Live: the chronology (65 events, 40 external-source-verified dates), all
 **twenty-two philosopher reception pages** in three locales (en authoritative;
-es/pt hand-translated, ADR-0004), Wayback fallbacks on the references, and
+es/pt assistant-translated, ADR-0004), Wayback fallbacks on the references, and
 the **self-testimony layer** — Olavo's own in-lecture accounts of his life,
 surfaced as attributed paraphrase (ADR-0003; findings in olavo#3). Open:
 verbatim quotations (blocked on audio verification, olavo#2) and the
